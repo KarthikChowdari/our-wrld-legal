@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account &amp; Data Deletion — our wrld</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #F6EBD8;
+      --surface: #FFFBF2;
+      --callout-bg: #FBF1DE;
+      --callout-border: #C98B3E;
+      --border: #E2D3BC;
+      --offset: #D8C5A8;
+      --ink: #231F20;
+      --muted: #5C534A;
+      --accent: #7A4B2A;
+      --pill-bg: #F1E3CB;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 20px 56px;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.68;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      margin-bottom: 18px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background-color: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .back-link:hover,
+    .back-link:focus-visible {
+      border-color: var(--accent);
+      color: var(--accent);
+      outline: none;
+    }
+
+    .document-card {
+      background-color: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 3px 0 var(--offset);
+      padding: 36px 34px;
+    }
+
+    .doc-header {
+      margin-bottom: 24px;
+    }
+
+    .brand-label {
+      margin: 0 0 6px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 32px;
+      line-height: 1.22;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 8px 0 0;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .intro {
+      margin: 0;
+      color: var(--ink);
+    }
+
+    section {
+      margin-top: 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .badge {
+      display: inline-block;
+      margin-right: 8px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background-color: var(--pill-bg);
+      color: var(--accent);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      vertical-align: middle;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ol, ul {
+      margin: 0 0 12px;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--ink);
+    }
+
+    code {
+      padding: 2px 6px;
+      border-radius: 6px;
+      background-color: var(--pill-bg);
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      font-weight: 600;
+    }
+
+    .cta-button {
+      display: inline-block;
+      margin-top: 8px;
+      margin-bottom: 6px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      background-color: var(--ink);
+      color: #FFFBF2;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 3px 0 #4B4340;
+    }
+
+    .cta-button:hover,
+    .cta-button:focus-visible {
+      background-color: var(--accent);
+      color: #FFFBF2;
+      box-shadow: 0 3px 0 #53311A;
+      outline: none;
+    }
+
+    .callout {
+      margin-top: 24px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background-color: var(--callout-bg);
+      border: 1.5px solid var(--border);
+      border-left: 5px solid var(--callout-border);
+    }
+
+    .callout-title {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .callout p {
+      margin: 0 0 10px;
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    .callout ul {
+      margin: 0;
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--ink);
+    }
+
+    .footer {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 18px;
+      margin-bottom: 8px;
+    }
+
+    .footer p {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 20px 14px 40px;
+      }
+
+      .document-card {
+        padding: 24px 20px;
+        border-radius: 20px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      h2 {
+        font-size: 18.5px;
+      }
+
+      .callout {
+        padding: 16px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <a class="back-link" href="index.html">&larr; Back to our wrld</a>
+    </div>
+
+    <article class="document-card">
+      <header class="doc-header">
+        <p class="brand-label">our wrld</p>
+        <h1>Account &amp; Data Deletion</h1>
+        <p class="subtitle">Public deletion instructions for <strong>our wrld</strong> &middot; No login required</p>
+      </header>
+
+      <p class="intro">
+        You can permanently delete your <strong>our wrld</strong> account and associated personal data at any time—either instantly inside the app or by emailing us if you have already uninstalled the app.
+      </p>
+
+      <section>
+        <h2><span class="badge">Option 1</span>In-App Deletion (Instant)</h2>
+        <p>If you still have access to the <strong>our wrld</strong> app, this is the fastest way to delete your account immediately:</p>
+        <ol>
+          <li>Open <strong>our wrld</strong> and sign in to your account.</li>
+          <li>Go to <strong>Settings &rarr; Account &amp; Support &rarr; Delete Account &amp; All Data</strong>.</li>
+          <li>Type <code>DELETE</code> to confirm permanent removal.</li>
+        </ol>
+        <p>
+          <em>Optional backup:</em> Before deleting, you can export a copy of your data from <strong>Settings &rarr; Data, Exports &amp; Legal &rarr; Export My Data (JSON)</strong> or bind your journal as a PDF via <strong>Export Journal as PDF</strong>.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="badge">Option 2</span>Email Request (No App Required)</h2>
+        <p>
+          If you have uninstalled <strong>our wrld</strong> or can no longer sign in, send an email to <a href="mailto:ourwrld.app@gmail.com">ourwrld.app@gmail.com</a> from your account’s registered email address with the subject line <strong>&ldquo;Delete my our wrld account&rdquo;</strong>.
+        </p>
+        <p>
+          <a class="cta-button" href="mailto:ourwrld.app@gmail.com?subject=Delete%20my%20our%20wrld%20account">Email Deletion Request</a>
+        </p>
+        <p>
+          To protect your privacy, we will verify account ownership before erasing data. Verified email deletion requests are processed promptly and within <strong>30 days</strong>.
+        </p>
+      </section>
+
+      <section>
+        <h2>What Is Permanently Deleted</h2>
+        <ul>
+          <li>Your <strong>our wrld</strong> account credentials and profile record</li>
+          <li>Your owned journal, all entries (including Secret Entries), and canvas pages</li>
+          <li>All uploaded photos, videos, and voice notes associated with your journal</li>
+          <li>Your goals and authored sticky notes</li>
+        </ul>
+        <p>
+          <strong>Note for paired spaces:</strong> Deleting your account removes only your account and your owned journal. Your paired partner’s own journal, entries, and uploaded media remain completely intact.
+        </p>
+      </section>
+
+      <section>
+        <h2>What May Be Temporarily Retained</h2>
+        <p>
+          No journal content or uploaded media is retained by <strong>our wrld</strong> after deletion. Minimal billing, transaction, or tax records may be retained separately by <strong>Google Play</strong>, <strong>Apple</strong>, or <strong>RevenueCat</strong> where required by applicable law, tax obligations, or fraud-prevention rules.
+        </p>
+      </section>
+
+      <aside class="callout" aria-label="Active subscription reminder">
+        <h2 class="callout-title">Active our wrld+ Subscribers — Please Read</h2>
+        <p>
+          Deleting your <strong>our wrld</strong> account does <strong>not</strong> automatically cancel an active Google Play or Apple App Store subscription. To prevent future renewal charges, please cancel your subscription directly through your store settings:
+        </p>
+        <ul>
+          <li><a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">Manage or cancel on Google Play</a></li>
+          <li><a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener noreferrer">Manage or cancel on the Apple App Store</a></li>
+        </ul>
+      </aside>
+    </article>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:ourwrld.app@gmail.com">ourwrld.app@gmail.com</a>
+      </div>
+      <p>&copy; 2026 our wrld</p>
+    </footer>
+  </main>
+</body>
+</html>

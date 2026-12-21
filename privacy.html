@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — our wrld</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #F6EBD8;
+      --surface: #FFFBF2;
+      --border: #E2D3BC;
+      --offset: #D8C5A8;
+      --ink: #231F20;
+      --muted: #5C534A;
+      --accent: #7A4B2A;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 20px 56px;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.68;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      margin-bottom: 18px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background-color: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .back-link:hover,
+    .back-link:focus-visible {
+      border-color: var(--accent);
+      color: var(--accent);
+      outline: none;
+    }
+
+    .document-card {
+      background-color: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 3px 0 var(--offset);
+      padding: 36px 34px;
+    }
+
+    .doc-header {
+      margin-bottom: 24px;
+    }
+
+    .brand-label {
+      margin: 0 0 6px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 32px;
+      line-height: 1.22;
+      color: var(--ink);
+    }
+
+    .effective-date {
+      margin: 8px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .intro {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    section {
+      margin-top: 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    section p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--ink);
+    }
+
+    .footer {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 18px;
+      margin-bottom: 8px;
+    }
+
+    .footer p {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 20px 14px 40px;
+      }
+
+      .document-card {
+        padding: 24px 20px;
+        border-radius: 20px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      h2 {
+        font-size: 18.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <a class="back-link" href="index.html">&larr; Back to our wrld</a>
+    </div>
+
+    <article class="document-card">
+      <header class="doc-header">
+        <p class="brand-label">our wrld</p>
+        <h1>Privacy Policy</h1>
+        <p class="effective-date">Effective December 21, 2026</p>
+      </header>
+
+      <p class="intro">our wrld (&quot;Two journals. One quiet space.&quot;) is built as an intimate, private shared journal for two people. We collect only what is needed to store your journal safely, sync it between your devices and your paired person, and support optional features you choose to use.</p>
+
+      <section>
+        <h2>1. Information We Collect</h2>
+        <p>Account details: Your email address, chosen display name, and authentication metadata managed through Supabase Auth (including optional Google Sign-In and Sign in with Apple on iOS) and stored in your profile record.</p>
+        <p>Journal content: Your journal title, cover and paper preferences, dated entries, page canvas layouts, text, keepsake accents, optional song metadata, and any photos or videos you choose to upload.</p>
+        <p>Ephemeral Sticky Notes: Short notes you leave on your paired partner’s book cover until they are opened and read.</p>
+        <p>Notifications &amp; device data: If you opt into notifications, we store your notification preferences and push notification token so we can deliver partner activity alerts and optional writing reminders.</p>
+        <p>Subscription status: Entitlement and subscription status (such as whether you or your paired space has an active our wrld+ plan) synced through RevenueCat. We never see or store your payment card numbers or billing credentials.</p>
+        <p>Consent timestamps: Records of when you confirmed your age eligibility and accepted our Terms of Service and Privacy Policy.</p>
+      </section>
+
+      <section>
+        <h2>2. How Your Data Is Stored &amp; Protected</h2>
+        <p>All journal data is transmitted over encrypted HTTPS/TLS connections and stored in Supabase PostgreSQL with strict Row Level Security (RLS), so only authenticated members of your two-person space can access shared space data.</p>
+        <p>Uploaded photos and videos are stored in a private Supabase Storage bucket (journal-media) and accessed strictly through short-lived signed URLs generated for authorized members.</p>
+        <p>Secret Entries: Entries you mark as Secret are enforced at the database level via RLS so even your paired person cannot read their contents or pages.</p>
+        <p>Ephemeral Sticky Notes: Once your partner opens a sticky note you left on their book, it is permanently deleted from the database.</p>
+        <p>On-device storage: Authentication sessions are stored in encrypted device storage (expo-secure-store). Media cached for faster offline reading is kept in a local app cache that you can clear at any time from Settings → Data, Exports &amp; Legal → Offline Cache.</p>
+      </section>
+
+      <section>
+        <h2>3. Third-Party Services &amp; Zero Ad Tracking</h2>
+        <p>our wrld contains zero third-party advertising SDKs, zero cross-app tracking, and zero behavioral ad profiling. We never sell, rent, or trade your personal information or journal entries to third parties.</p>
+        <p>We rely on the following trusted infrastructure and service providers solely to operate the app on your behalf:</p>
+        <p>Supabase: Authentication, PostgreSQL database with Row Level Security, and private file storage (journal-media bucket) with signed URLs.</p>
+        <p>Google Sign-In &amp; Sign in with Apple: Optional OAuth authentication providers (Sign in with Apple on iOS) that share only the basic account details needed to sign you in.</p>
+        <p>Expo Push Notifications &amp; Firebase Cloud Messaging (FCM): Delivery of optional partner activity notifications and reminders (along with Apple Push Notification service on iOS).</p>
+        <p>iTunes Search API: Optional song search and 30-second audio previews for our wrld+ users. Only the search query you enter is sent when searching; no journal content or personal identifiers are shared.</p>
+        <p>RevenueCat, Google Play &amp; Apple App Store: Subscription billing, purchase verification, entitlement synchronization, and purchase restoration.</p>
+      </section>
+
+      <section>
+        <h2>4. Shared Subscriptions (our wrld+)</h2>
+        <p>One active our wrld+ subscription unlocks Plus features for both paired journals in the shared space. We link subscription entitlement status to the shared space solely so both members receive access.</p>
+        <p>Important: Deleting your our wrld account does not automatically cancel an active Google Play or Apple App Store subscription. To avoid future charges, you must cancel directly in your Google Play or Apple App Store subscription settings.</p>
+      </section>
+
+      <section>
+        <h2>5. Your Privacy Rights, Exports &amp; Data Deletion</h2>
+        <p>Whether you are protected under the EU/UK GDPR, India’s Digital Personal Data Protection (DPDP) Act, Google Play or Apple App Store privacy standards, or similar privacy laws, you retain clear control over your personal data:</p>
+        <p>Access &amp; Portability: You can download a complete JSON archive of your own profile, journal, entries (including Secret Entries), canvas pages, media metadata, and authored sticky notes from Settings → Data, Exports &amp; Legal → Export My Data (JSON). You can also bind your journal into a print-ready PDF book from Settings → Data, Exports &amp; Legal → Export Journal as PDF.</p>
+        <p>Correction &amp; Consent Withdrawal: You can update your display name and edit or remove your journal entries and pages directly inside the app, disable notifications in app or device settings at any time, and clear your local offline cache.</p>
+        <p>Leaving a Space: From Settings → Your Space, you can leave your current space. If paired, this permanently deletes your journal, entries, and uploaded media from that space and rotates the invite code while leaving your partner’s journal untouched. If solo, leaving deletes the empty space.</p>
+        <p>Self-Service Account &amp; Data Deletion: You can permanently delete your our wrld account and all associated personal data—including your profile, journal, entries (including Secret Entries), uploaded media, and authored sticky notes—from Settings → Account &amp; Support → Delete Account &amp; All Data. If you are paired, your partner’s journal remains completely intact.</p>
+        <p>Email Deletion Requests: If you have uninstalled the app or can no longer sign in, email <a href="mailto:ourwrld.app@gmail.com">ourwrld.app@gmail.com</a> from your account email address (or include details to help us verify ownership) to request account and data deletion. Verified requests are processed promptly and within 30 days.</p>
+        <p>Complaints &amp; Grievance Redressal: You may contact us at <a href="mailto:ourwrld.app@gmail.com">ourwrld.app@gmail.com</a> with any privacy concern or grievance. Where applicable, you also have the right to lodge a complaint with your local data protection authority (such as an EU/UK supervisory authority or the Data Protection Board of India).</p>
+      </section>
+
+      <section>
+        <h2>6. Age Requirement (13+)</h2>
+        <p>our wrld is intended for individuals aged 13 and older, or the minimum age required to consent to digital services in your jurisdiction (with verifiable parental or guardian consent where required under applicable laws such as the GDPR or India’s DPDP Act).</p>
+        <p>We do not knowingly collect personal information from children under 13. If you believe a child under 13 has created an account, please contact <a href="mailto:ourwrld.app@gmail.com">ourwrld.app@gmail.com</a> so we can promptly investigate and delete the account and associated data.</p>
+      </section>
+
+      <section>
+        <h2>7. Policy Updates &amp; Contact Us</h2>
+        <p>We may update this Privacy Policy from time to time to reflect changes in our app, infrastructure, or legal obligations. When we make updates, we will revise the Effective date shown at the top of this document.</p>
+        <p>If you have questions about this Privacy Policy or wish to exercise any privacy right, please contact us at <a href="mailto:ourwrld.app@gmail.com">ourwrld.app@gmail.com</a>.</p>
+      </section>
+    </article>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="delete-account.html">Account &amp; Data Deletion</a>
+        <a href="mailto:ourwrld.app@gmail.com">ourwrld.app@gmail.com</a>
+      </div>
+      <p>&copy; 2026 our wrld</p>
+    </footer>
+  </main>
+</body>
+</html>
